@@ -1,0 +1,1138 @@
+{
+  "water_temp_c": 22.7,
+  "dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10"
+  ],
+  "date_labels": [
+    "Fri 4th",
+    "Sat 5th",
+    "Sun 6th",
+    "Mon 7th",
+    "Tue 8th",
+    "Wed 9th",
+    "Thu 10th"
+  ],
+  "today": {
+    "date": "2026-12-04",
+    "date_label": "Fri 4th",
+    "temp_max": 26.0,
+    "wind_speed": 22.2,
+    "wind_direction": "SW",
+    "description": "Sunny"
+  },
+  "snorkel": {
+    "Mettams Pool": {
+      "2026-12-05": {
+        "rating": "OK",
+        "score": 5.7,
+        "waves": 0.74,
+        "wind": 11.4,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "Good",
+        "score": 6.6,
+        "waves": 0.62,
+        "wind": 6.8,
+        "best_time": "10:00-13:00"
+      },
+      "2026-12-07": {
+        "rating": "Good",
+        "score": 6.4,
+        "waves": 0.59,
+        "wind": 23.9,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 7.3,
+        "waves": 0.37,
+        "wind": 18.8,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 8.5,
+        "waves": 0.24,
+        "wind": 14.1,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.9,
+        "waves": 0.3,
+        "wind": 11.1,
+        "best_time": "06:00-09:00"
+      }
+    },
+    "Hamersley Pool": {
+      "2026-12-05": {
+        "rating": "OK",
+        "score": 5.7,
+        "waves": 0.74,
+        "wind": 11.4,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "Good",
+        "score": 6.6,
+        "waves": 0.62,
+        "wind": 6.8,
+        "best_time": "10:00-13:00"
+      },
+      "2026-12-07": {
+        "rating": "Good",
+        "score": 6.4,
+        "waves": 0.59,
+        "wind": 23.9,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 7.3,
+        "waves": 0.37,
+        "wind": 18.8,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 8.5,
+        "waves": 0.24,
+        "wind": 14.1,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.9,
+        "waves": 0.3,
+        "wind": 11.1,
+        "best_time": "06:00-09:00"
+      }
+    },
+    "Watermans Bay": {
+      "2026-12-05": {
+        "rating": "OK",
+        "score": 5.0,
+        "waves": 0.76,
+        "wind": 11.4,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "Good",
+        "score": 7.0,
+        "waves": 0.44,
+        "wind": 6.8,
+        "best_time": "10:00-13:00"
+      },
+      "2026-12-07": {
+        "rating": "Good",
+        "score": 6.7,
+        "waves": 0.49,
+        "wind": 23.9,
+        "best_time": "11:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Great",
+        "score": 7.7,
+        "waves": 0.32,
+        "wind": 18.8,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 8.9,
+        "waves": 0.15,
+        "wind": 14.1,
+        "best_time": "09:00-12:00"
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.5,
+        "waves": 0.31,
+        "wind": 11.1,
+        "best_time": "06:00-09:00"
+      }
+    },
+    "North Cottesloe": {
+      "2026-12-05": {
+        "rating": "Poor",
+        "score": 4.2,
+        "waves": 1.06,
+        "wind": 9.4,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "OK",
+        "score": 5.8,
+        "waves": 0.68,
+        "wind": 6.4,
+        "best_time": "09:00-12:00"
+      },
+      "2026-12-07": {
+        "rating": "Good",
+        "score": 6.5,
+        "waves": 0.58,
+        "wind": 18.2,
+        "best_time": "11:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 7.4,
+        "waves": 0.37,
+        "wind": 16.0,
+        "best_time": "06:00-09:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 8.6,
+        "waves": 0.22,
+        "wind": 11.1,
+        "best_time": "09:00-12:00"
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 6.8,
+        "waves": 0.39,
+        "wind": 9.8,
+        "best_time": "06:00-09:00"
+      }
+    },
+    "Boyinaboat Reef": {
+      "2026-12-05": {
+        "rating": "OK",
+        "score": 4.5,
+        "waves": 1.1,
+        "wind": 11.4,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "OK",
+        "score": 5.4,
+        "waves": 0.81,
+        "wind": 6.8,
+        "best_time": "08:00-11:00"
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.6,
+        "waves": 0.71,
+        "wind": 23.9,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.9,
+        "waves": 0.45,
+        "wind": 18.8,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 8.3,
+        "waves": 0.29,
+        "wind": 14.1,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.6,
+        "waves": 0.41,
+        "wind": 11.1,
+        "best_time": "06:00-09:00"
+      }
+    },
+    "Omeo Wreck": {
+      "2026-12-05": {
+        "rating": "Poor",
+        "score": 4.0,
+        "waves": 1.27,
+        "wind": 12.8,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "OK",
+        "score": 5.6,
+        "waves": 0.72,
+        "wind": 12.0,
+        "best_time": "09:00-12:00"
+      },
+      "2026-12-07": {
+        "rating": "Good",
+        "score": 6.1,
+        "waves": 0.62,
+        "wind": 17.0,
+        "best_time": "10:00-13:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 7.4,
+        "waves": 0.44,
+        "wind": 11.9,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 7.9,
+        "waves": 0.36,
+        "wind": 11.8,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 6.8,
+        "waves": 0.45,
+        "wind": 13.5,
+        "best_time": "09:00-12:00"
+      }
+    },
+    "Point Peron": {
+      "2026-12-05": {
+        "rating": "Poor",
+        "score": 4.0,
+        "waves": 1.29,
+        "wind": 13.7,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-06": {
+        "rating": "OK",
+        "score": 5.1,
+        "waves": 0.84,
+        "wind": 14.0,
+        "best_time": "10:00-13:00"
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "waves": 0.7,
+        "wind": 17.2,
+        "best_time": "11:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 7.1,
+        "waves": 0.5,
+        "wind": 9.7,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 7.6,
+        "waves": 0.35,
+        "wind": 9.2,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 6.5,
+        "waves": 0.52,
+        "wind": 15.9,
+        "best_time": "10:00-13:00"
+      }
+    },
+    "Burns Beach": {
+      "2026-12-05": {
+        "rating": "Poor",
+        "score": 3.8,
+        "waves": 1.64,
+        "wind": 11.4,
+        "best_time": "06:00-09:00"
+      },
+      "2026-12-06": {
+        "rating": "OK",
+        "score": 4.7,
+        "waves": 1.04,
+        "wind": 6.8,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 4.7,
+        "waves": 0.89,
+        "wind": 23.9,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.0,
+        "waves": 0.58,
+        "wind": 18.8,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 7.9,
+        "waves": 0.38,
+        "wind": 14.1,
+        "best_time": "12:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 6.5,
+        "waves": 0.51,
+        "wind": 11.1,
+        "best_time": "06:00-09:00"
+      }
+    },
+    "Yanchep Lagoon": {
+      "2026-12-05": {
+        "rating": "Poor",
+        "score": 3.7,
+        "waves": 1.31,
+        "wind": 15.2,
+        "best_time": "08:00-11:00"
+      },
+      "2026-12-06": {
+        "rating": "OK",
+        "score": 5.2,
+        "waves": 0.77,
+        "wind": 7.7,
+        "best_time": "07:00-10:00"
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.5,
+        "waves": 0.61,
+        "wind": 24.5,
+        "best_time": "11:00-14:00"
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 7.0,
+        "waves": 0.41,
+        "wind": 16.9,
+        "best_time": "11:00-14:00"
+      },
+      "2026-12-09": {
+        "rating": "Great",
+        "score": 7.8,
+        "waves": 0.32,
+        "wind": 16.0,
+        "best_time": "11:00-14:00"
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 7.1,
+        "waves": 0.45,
+        "wind": 13.0,
+        "best_time": "06:00-09:00"
+      }
+    }
+  },
+  "sunbathing": {
+    "North Cottesloe": {
+      "2026-12-05": {
+        "rating": "Great",
+        "score": 7.8,
+        "temp": 24,
+        "wind": 9,
+        "temp_max": 28,
+        "temp_min": 19,
+        "wind_max": 19
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.8,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 20
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 18,
+        "temp_max": 40,
+        "temp_min": 23,
+        "wind_max": 20
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 16,
+        "temp_max": 40,
+        "temp_min": 27,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 6.9,
+        "temp": 28,
+        "wind": 11,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.2,
+        "temp": 22,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 20,
+        "wind_max": 20
+      }
+    },
+    "Cottesloe": {
+      "2026-12-05": {
+        "rating": "Great",
+        "score": 7.8,
+        "temp": 24,
+        "wind": 9,
+        "temp_max": 28,
+        "temp_min": 19,
+        "wind_max": 19
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 20
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 18,
+        "temp_max": 39,
+        "temp_min": 23,
+        "wind_max": 20
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 16,
+        "temp_max": 40,
+        "temp_min": 27,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.0,
+        "temp": 28,
+        "wind": 11,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.2,
+        "temp": 22,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 19,
+        "wind_max": 20
+      }
+    },
+    "Swanbourne": {
+      "2026-12-05": {
+        "rating": "Great",
+        "score": 7.8,
+        "temp": 24,
+        "wind": 9,
+        "temp_max": 28,
+        "temp_min": 19,
+        "wind_max": 19
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 20
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 18,
+        "temp_max": 39,
+        "temp_min": 23,
+        "wind_max": 20
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 16,
+        "temp_max": 40,
+        "temp_min": 27,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.0,
+        "temp": 28,
+        "wind": 11,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.2,
+        "temp": 22,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 20,
+        "wind_max": 20
+      }
+    },
+    "City Beach": {
+      "2026-12-05": {
+        "rating": "Great",
+        "score": 7.8,
+        "temp": 24,
+        "wind": 9,
+        "temp_max": 28,
+        "temp_min": 19,
+        "wind_max": 19
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 20
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 18,
+        "temp_max": 39,
+        "temp_min": 23,
+        "wind_max": 20
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 16,
+        "temp_max": 40,
+        "temp_min": 27,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.0,
+        "temp": 28,
+        "wind": 11,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.2,
+        "temp": 22,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 20,
+        "wind_max": 20
+      }
+    },
+    "Floreat": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 7.4,
+        "temp": 24,
+        "wind": 10,
+        "temp_max": 27,
+        "temp_min": 19,
+        "wind_max": 21
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 21
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.5,
+        "temp": 24,
+        "wind": 21,
+        "temp_max": 40,
+        "temp_min": 23,
+        "wind_max": 22
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 17,
+        "temp_max": 40,
+        "temp_min": 26,
+        "wind_max": 20
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 6.9,
+        "temp": 28,
+        "wind": 12,
+        "temp_max": 37,
+        "temp_min": 21,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.0,
+        "temp": 21,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 19,
+        "wind_max": 20
+      }
+    },
+    "Scarborough": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 7.4,
+        "temp": 24,
+        "wind": 10,
+        "temp_max": 27,
+        "temp_min": 19,
+        "wind_max": 21
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 21
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.5,
+        "temp": 24,
+        "wind": 21,
+        "temp_max": 40,
+        "temp_min": 23,
+        "wind_max": 22
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 17,
+        "temp_max": 40,
+        "temp_min": 26,
+        "wind_max": 20
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 6.9,
+        "temp": 28,
+        "wind": 12,
+        "temp_max": 37,
+        "temp_min": 21,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.0,
+        "temp": 21,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 19,
+        "wind_max": 20
+      }
+    },
+    "Trigg": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 7.4,
+        "temp": 24,
+        "wind": 10,
+        "temp_max": 27,
+        "temp_min": 19,
+        "wind_max": 21
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 6,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 21
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.5,
+        "temp": 24,
+        "wind": 21,
+        "temp_max": 40,
+        "temp_min": 23,
+        "wind_max": 22
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 17,
+        "temp_max": 40,
+        "temp_min": 26,
+        "wind_max": 20
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 6.9,
+        "temp": 28,
+        "wind": 12,
+        "temp_max": 37,
+        "temp_min": 21,
+        "wind_max": 15
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 8.0,
+        "temp": 21,
+        "wind": 10,
+        "temp_max": 24,
+        "temp_min": 19,
+        "wind_max": 20
+      }
+    },
+    "Sorrento": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 7.3,
+        "temp": 23,
+        "wind": 11,
+        "temp_max": 26,
+        "temp_min": 19,
+        "wind_max": 22
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 7,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 22
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.6,
+        "temp": 24,
+        "wind": 24,
+        "temp_max": 39,
+        "temp_min": 23,
+        "wind_max": 25
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 19,
+        "temp_max": 40,
+        "temp_min": 25,
+        "wind_max": 22
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.1,
+        "temp": 28,
+        "wind": 14,
+        "temp_max": 35,
+        "temp_min": 21,
+        "wind_max": 17
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 21,
+        "wind": 11,
+        "temp_max": 23,
+        "temp_min": 19,
+        "wind_max": 21
+      }
+    },
+    "Hillarys": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 7.3,
+        "temp": 23,
+        "wind": 11,
+        "temp_max": 26,
+        "temp_min": 19,
+        "wind_max": 22
+      },
+      "2026-12-06": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 18,
+        "wind": 7,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 22
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.6,
+        "temp": 24,
+        "wind": 24,
+        "temp_max": 39,
+        "temp_min": 23,
+        "wind_max": 25
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.2,
+        "temp": 28,
+        "wind": 19,
+        "temp_max": 40,
+        "temp_min": 25,
+        "wind_max": 22
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.1,
+        "temp": 28,
+        "wind": 14,
+        "temp_max": 35,
+        "temp_min": 21,
+        "wind_max": 17
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.6,
+        "temp": 21,
+        "wind": 11,
+        "temp_max": 23,
+        "temp_min": 19,
+        "wind_max": 21
+      }
+    },
+    "Leighton": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 6.9,
+        "temp": 23,
+        "wind": 13,
+        "temp_max": 27,
+        "temp_min": 19,
+        "wind_max": 22
+      },
+      "2026-12-06": {
+        "rating": "Good",
+        "score": 7.3,
+        "temp": 18,
+        "wind": 12,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 23
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 17,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 23
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.8,
+        "temp": 28,
+        "wind": 12,
+        "temp_max": 38,
+        "temp_min": 25,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.0,
+        "temp": 29,
+        "wind": 12,
+        "temp_max": 35,
+        "temp_min": 22,
+        "wind_max": 17
+      },
+      "2026-12-10": {
+        "rating": "Great",
+        "score": 7.5,
+        "temp": 22,
+        "wind": 14,
+        "temp_max": 23,
+        "temp_min": 20,
+        "wind_max": 21
+      }
+    },
+    "South Beach": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 6.8,
+        "temp": 23,
+        "wind": 13,
+        "temp_max": 27,
+        "temp_min": 19,
+        "wind_max": 22
+      },
+      "2026-12-06": {
+        "rating": "Good",
+        "score": 7.3,
+        "temp": 18,
+        "wind": 12,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 23
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 17,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 23
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.8,
+        "temp": 28,
+        "wind": 12,
+        "temp_max": 38,
+        "temp_min": 25,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.0,
+        "temp": 29,
+        "wind": 12,
+        "temp_max": 35,
+        "temp_min": 22,
+        "wind_max": 17
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 7.4,
+        "temp": 22,
+        "wind": 14,
+        "temp_max": 23,
+        "temp_min": 20,
+        "wind_max": 21
+      }
+    },
+    "Bathers Beach": {
+      "2026-12-05": {
+        "rating": "Good",
+        "score": 6.8,
+        "temp": 23,
+        "wind": 13,
+        "temp_max": 27,
+        "temp_min": 19,
+        "wind_max": 22
+      },
+      "2026-12-06": {
+        "rating": "Good",
+        "score": 7.3,
+        "temp": 18,
+        "wind": 12,
+        "temp_max": 29,
+        "temp_min": 18,
+        "wind_max": 23
+      },
+      "2026-12-07": {
+        "rating": "OK",
+        "score": 5.9,
+        "temp": 23,
+        "wind": 17,
+        "temp_max": 37,
+        "temp_min": 22,
+        "wind_max": 23
+      },
+      "2026-12-08": {
+        "rating": "Good",
+        "score": 6.8,
+        "temp": 28,
+        "wind": 12,
+        "temp_max": 38,
+        "temp_min": 25,
+        "wind_max": 19
+      },
+      "2026-12-09": {
+        "rating": "Good",
+        "score": 7.0,
+        "temp": 29,
+        "wind": 12,
+        "temp_max": 35,
+        "temp_min": 22,
+        "wind_max": 17
+      },
+      "2026-12-10": {
+        "rating": "Good",
+        "score": 7.4,
+        "temp": 22,
+        "wind": 14,
+        "temp_max": 23,
+        "temp_min": 20,
+        "wind_max": 21
+      }
+    }
+  },
+  "top_picks": {
+    "best_snorkel": {
+      "score": 8.9,
+      "spot": "Watermans Bay",
+      "day": "Wed 9th",
+      "time": "09:00-12:00",
+      "why": "0.1m waves, 14km/h wind",
+      "wave_avg": 0.15,
+      "wind": 14.1,
+      "note": "",
+      "viable": true
+    },
+    "best_sunbathing": {
+      "score": 8.2,
+      "spot": "North Cottesloe",
+      "day": "Thu 10th",
+      "why": "22\u00b0C, 10km/h wind",
+      "temp": 21.7,
+      "wind": 9.8,
+      "note": "",
+      "viable": true
+    },
+    "hidden_gem": {
+      "spot": "Hamersley Pool",
+      "day": "Wed 9th",
+      "time": "09:00-12:00",
+      "why": "Same conditions as Mettams, fewer people"
+    }
+  },
+  "errors": [],
+  "meta": {
+    "version": "6.0.0",
+    "mode": "v6",
+    "generated_at": "2026-12-04T21:03:41.380399",
+    "cache_hits": []
+  },
+  "summary": "Best snorkelling at Watermans Bay (8.9/10). Best beach day at North Cottesloe (8.2/10). Water temperature 22.7\u00b0C."
+}
